@@ -1,6 +1,6 @@
 name: apiverve_regextester
 description: "Regex Tester tests regular expressions against input strings across operations like match, search, replace, and split. It reports compilation validity, syntax error details, execution timing, and structural pattern analysis."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/regextester?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/regextester-api/tree/main/dart
 
