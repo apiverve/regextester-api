@@ -11,7 +11,7 @@ namespace APIVerve.API.RegexTester
     public class RegexTesterQueryOptions
     {
         /// <summary>
-        /// The regular expression pattern to test. Maximum 500 characters
+        /// The regular expression pattern to test. A JavaScript literal such as /ab+c/gi is unwrapped and its flags applied. Maximum 500 characters
         /// </summary>
         [JsonProperty("pattern")]
         public string Pattern { get; set; }
