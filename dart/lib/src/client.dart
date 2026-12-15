@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/regextester?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [pattern] (required) - The regular expression pattern to test. Maximum 500 characters [maxLength: 500]
+/// * [pattern] (required) - The regular expression pattern to test. A JavaScript literal such as /ab+c/gi is unwrapped and its flags applied. Maximum 500 characters [maxLength: 500]
 /// * [text] (required) - The text to test the pattern against. Maximum 20000 characters [maxLength: 20000]
 /// * [flags] - Regex flags: g (global), i (case insensitive), m (multiline), s (dotall), u (unicode), y (sticky)
 /// * [testType] - Operation type
